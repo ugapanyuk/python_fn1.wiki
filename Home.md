@@ -32,6 +32,26 @@
 
 - [Настройка среды для работы с Python](https://code.visualstudio.com/docs/python/environments) 
 - [Пакетный менеджер PIP](https://pip.pypa.io/en/stable/getting-started/)
-- [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/python_intro.ipynb)
-- [Пример решения квадратного уравнения](https://github.com/ugapanyuk/python_fn1/blob/main/code/qr) 
+- [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
+- [Пример решения квадратного уравнения](https://github.com/ugapanyuk/python_fn1/blob/main/code/qr)
+- [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
+- [Параметры функций. Использование args, и kwargs.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/args_kwargs.ipynb)
 
+## Типы данных и коллекции:
+- [Встроенные типы данных в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/types_collections/built_in_types.ipynb)
+    - [Встроенные типы данных в Python - view](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2021/blob/main/notebooks/types_collections/built_in_types.ipynb)
+- [Коллекции в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/types_collections/collections.ipynb)
+
+## Введение в ООП:
+- [Возможности объектно-ориентированного программирования в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/oop/oop_adv.ipynb)
+- [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
+- [Примеры кода.](https://github.com/ugapanyuk/python_fn1/blob/main/code/figures)
+
+## Функциональное программирование в Python
+
+- [Функциональные возможности обработки коллекций.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/fp_collections.ipynb)
+- [Декораторы функций.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/decorators.ipynb)
+- [Итераторы и генераторы.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/iterators_generators.ipynb)
+- [Контекстные менеджеры.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/context_managers.ipynb)
+- [Работа с файлами в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/files/files.ipynb)
+- [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)

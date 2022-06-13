@@ -35,15 +35,15 @@
 - [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
 - [Пример решения квадратного уравнения](https://github.com/ugapanyuk/python_fn1/blob/main/code/qr)
 - [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
-- [Параметры функций. Использование args, и kwargs.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/args_kwargs.ipynb)
 
 ## Типы данных и коллекции:
 - [Встроенные типы данных в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/types_collections/built_in_types.ipynb)
     - [Встроенные типы данных в Python - view](https://nbviewer.jupyter.org/github/ugapanyuk/BKIT_2021/blob/main/notebooks/types_collections/built_in_types.ipynb)
 - [Коллекции в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/types_collections/collections.ipynb)
+- [Параметры функций. Использование args, и kwargs.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/args_kwargs.ipynb)
 
 ## Введение в ООП:
-- [Возможности объектно-ориентированного программирования в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/oop/oop_adv.ipynb)
+- [Возможности объектно-ориентированного программирования в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/oop/oop.ipynb)
 - [Документация по ООП.](https://docs.python.org/3/tutorial/classes.html)
 - [Примеры кода.](https://github.com/ugapanyuk/python_fn1/blob/main/code/figures)
 

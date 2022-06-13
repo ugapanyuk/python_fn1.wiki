@@ -23,6 +23,7 @@
 
 ## Создание окружений, пакеты, модули. Основные конструкции Python
 
+- [Презентация](https://github.com/ugapanyuk/python_fn1/blob/main/pres/modules.pdf)
 - [Лицензия](https://ru.wikipedia.org/wiki/Python_Software_Foundation_License) 
 - [Документирование кода](https://pythonchik.ru/osnovy/dokumentirovanie-koda-v-python) 
 

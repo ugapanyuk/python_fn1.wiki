@@ -14,7 +14,7 @@
 
 ### Инструментальные средства Python
 - [Интерпретатор Python](https://www.python.org/) 
-- [Проект Jupyter – средства на основе ноутбуков] - https://jupyter.org/
+- [Проект Jupyter – средства на основе ноутбуков](https://jupyter.org/)
 - [Установка Conda](https://www.anaconda.com/products/distribution)
 - [VSCode](https://code.visualstudio.com/) 
 - [Pycharm](https://www.jetbrains.com/ru-ru/pycharm/)
@@ -24,8 +24,11 @@
 
 - [Лицензия](https://ru.wikipedia.org/wiki/Python_Software_Foundation_License) 
 - [Документирование кода](https://pythonchik.ru/osnovy/dokumentirovanie-koda-v-python) 
-- [Оформление кода](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html 
-https://all-python.ru/osnovy/pep-8.html) 
+
+- Оформление кода
+    - [Статья 1](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html)
+    - [Статья 2](https://all-python.ru/osnovy/pep-8.html)
+
 - [Настройка среды для работы с Python](https://code.visualstudio.com/docs/python/environments) 
 - [Пакетный менеджер PIP](https://pip.pypa.io/en/stable/getting-started/)
 - [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/python_intro.ipynb)

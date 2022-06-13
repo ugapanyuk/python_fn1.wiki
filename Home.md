@@ -55,3 +55,6 @@
 - [Контекстные менеджеры.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/context_managers.ipynb)
 - [Работа с файлами в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/files/files.ipynb)
 - [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
+
+# Итоговая аттестация
+- [Вопросы к тесту](https://github.com/ugapanyuk/python_fn1/blob/main/exam/test.pdf)

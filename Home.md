@@ -23,7 +23,7 @@
 
 ## Создание окружений, пакеты, модули. Основные конструкции Python
 - [Презентация](https://github.com/ugapanyuk/python_fn1/blob/main/pres/modules.pdf)
-- [Создание виртуального окружения для Jupyter-notebook](https://github.com/ugapanyuk/python_fn1/wiki/conda_env)
+- [Создание виртуального окружения для Jupyter-ноутбуков](https://github.com/ugapanyuk/python_fn1/wiki/conda_env)
 - [Лицензия](https://ru.wikipedia.org/wiki/Python_Software_Foundation_License) 
 - [Документирование кода](https://pythonchik.ru/osnovy/dokumentirovanie-koda-v-python) 
 - Оформление кода

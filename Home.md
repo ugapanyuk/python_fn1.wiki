@@ -21,16 +21,18 @@
 - [Pycharm](https://www.jetbrains.com/ru-ru/pycharm/)
 - [Клавиатурные сокращения для Jupyter-ноутбуках](https://zen.yandex.ru/media/id/5acdb8b03dceb7c32f3431e0/python-jupyter-notebook-goriachie-klavishi-5ec4f42160d946423f031230) 
 
-## Создание окружений, пакеты, модули. Основные конструкции Python
+## Создание окружений, пакеты, модули. 
 - [Презентация](https://github.com/ugapanyuk/python_fn1/blob/main/pres/modules.pdf)
 - [Создание виртуального окружения для Jupyter-ноутбуков](https://github.com/ugapanyuk/python_fn1/wiki/conda_env)
+- [Пакетный менеджер PIP](https://pip.pypa.io/en/stable/getting-started/)
+- [Примеры кода для модулей, пакетов, импорта](https://github.com/ugapanyuk/python_fn1/tree/main/code/modules)
+
+## Язык Python. Основные конструкции языка.
 - [Лицензия](https://ru.wikipedia.org/wiki/Python_Software_Foundation_License) 
 - [Документирование кода](https://pythonchik.ru/osnovy/dokumentirovanie-koda-v-python) 
 - Оформление кода
     - [Статья 1](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html)
     - [Статья 2](https://all-python.ru/osnovy/pep-8.html)
-- [Настройка среды для работы с Python](https://code.visualstudio.com/docs/python/environments) 
-- [Пакетный менеджер PIP](https://pip.pypa.io/en/stable/getting-started/)
 - [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
 - [Пример решения квадратного уравнения](https://github.com/ugapanyuk/python_fn1/blob/main/code/qr)
 

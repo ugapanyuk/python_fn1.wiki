@@ -10,6 +10,7 @@
 - [Аналоги Github](https://trends.rbc.ru/trends/industry/622b8b4f9a7947053add4807) 
 - [Клиент Sourcetree](https://www.sourcetreeapp.com/) 
 - [Генерация ключей для Github](https://git-scm.com/book/ru/v2/Git-%D0%BD%D0%B0-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5-%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D0%BE%D0%B3%D0%BE-SSH-%D0%BA%D0%BB%D1%8E%D1%87%D0%B0) 
+    - [Исправление ошибки при работе с ключами](https://github.com/ugapanyuk/python_fn1/tree/main/errfix)
 - [Русская книга по Git и GitHub](https://git-scm.com/book/ru/v2) 
 
 ### Инструментальные средства Python

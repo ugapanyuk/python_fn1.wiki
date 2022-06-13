@@ -34,7 +34,6 @@
 - [Пакетный менеджер PIP](https://pip.pypa.io/en/stable/getting-started/)
 - [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
 - [Пример решения квадратного уравнения](https://github.com/ugapanyuk/python_fn1/blob/main/code/qr)
-- [Основные конструкции Python](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/intro/python_intro.ipynb)
 
 ## Типы данных и коллекции:
 - [Встроенные типы данных в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/types_collections/built_in_types.ipynb)

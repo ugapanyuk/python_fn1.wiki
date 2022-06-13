@@ -1,4 +1,4 @@
-# Создание виртуального окружения для Jupyter-notebook
+# Создание виртуального окружения для Jupyter-ноутбуков
 
 1. В качестве основы используется [статья.](https://moonbooks.org/Articles/How-to-use-a-specific-python-conda-environment-in-a-Jupyter-notebook-/)
 

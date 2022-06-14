@@ -69,16 +69,16 @@
     - [Список расширений](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/)
     - [Создание слайдов](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
     - [Библиотека RISE](https://rise.readthedocs.io/en/stable/)
-
 - [Jupyterlab](https://github.com/jupyterlab/jupyterlab)
     - [Расширения Jupyterlab](https://jupyterlab.readthedocs.io/en/stable/user/extensions.html)
     - [Список расширений](https://github.com/mauhai/awesome-jupyterlab)
-
-
-
+- [Электронная книга "Teaching and Learning with Jupyter"](https://jupyter4edu.github.io/jupyter-edu-book/)
+- [Фреймворк "JupyterBook" для создания электронных книг](https://jupyterbook.org/en/stable/intro.html)
 
 ## Библиотеки языка Python. Практика
-
+- [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/eda/eda_visualization.ipynb)
+- [Пример реализации метода k-ближайших соседей](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/knn/knn.ipynb)
+- [Пример прогнозирования временных рядов](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/timeseries/timeseries.ipynb)
 
 # Итоговая аттестация
 - [Вопросы к тесту](https://github.com/ugapanyuk/python_fn1/blob/main/exam/test.pdf)

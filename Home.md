@@ -56,5 +56,29 @@
 - [Работа с файлами в Python.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/fp/files/files.ipynb)
 - [Новые возможности функционального программирования в Python 3.10.](https://docs.python.org/3.10/whatsnew/3.10.html)
 
+## Модульное тестирование
+- [Введение в модульное тестирование.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/python_test.pdf)
+
+## Библиотеки и фреймворки языка Python. 
+- [Библиотеки обработки данных.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/data_libs_lect.pdf)
+- [Библиотеки разработки научных веб-приложений.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/web_libs_lect.pdf)
+
+## Средства Jupyter и их расширения. 
+- [Jupyter notebook](https://jupyter.org)
+    - [Расширения Jupyter notebook](https://towardsdatascience.com/jupyter-notebook-extensions-517fa69d2231)
+    - [Список расширений](https://jupyter-contrib-nbextensions.readthedocs.io/en/latest/)
+    - [Создание слайдов](https://medium.com/@mjspeck/presenting-code-using-jupyter-notebook-slides-a8a3c3b59d67)
+    - [Библиотека RISE](https://rise.readthedocs.io/en/stable/)
+
+- [Jupyterlab](https://github.com/jupyterlab/jupyterlab)
+    - [Расширения Jupyterlab](https://jupyterlab.readthedocs.io/en/stable/user/extensions.html)
+    - [Список расширений](https://github.com/mauhai/awesome-jupyterlab)
+
+
+
+
+## Библиотеки языка Python. Практика
+
+
 # Итоговая аттестация
 - [Вопросы к тесту](https://github.com/ugapanyuk/python_fn1/blob/main/exam/test.pdf)

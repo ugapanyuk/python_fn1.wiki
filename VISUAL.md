@@ -5,7 +5,7 @@
 * [Частые ошибки при визуализации данных](https://www.data-to-viz.com/caveats.html)
 
 ## Библиотеки визуализации данных
-* [Matplotlib](https://matplotlib.org/gallery/index.html)
+* [Matplotlib](https://matplotlib.org/stable/gallery/index.html)
 * [Seaborn](https://seaborn.pydata.org/examples/index.html)
 * [Plotly](https://plot.ly/python/)
 * [Graphviz](https://graphviz.readthedocs.io/en/stable/)

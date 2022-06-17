@@ -66,8 +66,8 @@
     - [Пример для фреймворка gradio.](https://github.com/ugapanyuk/ml_gradio_example)
     - [Пример для фреймворка dash.](https://github.com/ugapanyuk/ml_dash_example)
 - [Средства и способы визуализации данных.](https://github.com/ugapanyuk/python_fn1/wiki/VISUAL)
-- [Символьные вычисления с SymPy](https://docs.sympy.org/latest/index.html)
-    - [Матрицы (и дроби)](https://docs.sympy.org/latest/modules/matrices/matrices.html)
+- [Символьные вычисления с SymPy.](https://docs.sympy.org/latest/index.html)
+    - [Матрицы (и дроби).](https://docs.sympy.org/latest/modules/matrices/matrices.html)
 
 ## Средства Jupyter и их расширения
 - [Jupyter notebook.](https://jupyter.org)

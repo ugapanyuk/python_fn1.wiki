@@ -60,12 +60,14 @@
 - [Введение в модульное тестирование.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/python_test.pdf)
 
 ## Библиотеки и фреймворки для языка Python 
-- [Средства и способы визуализации данных.](https://github.com/ugapanyuk/python_fn1/wiki/VISUAL)
 - [Библиотеки обработки данных.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/data_libs_lect.pdf)
 - [Библиотеки разработки научных веб-приложений.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/web_libs_lect.pdf)
     - [Пример для фреймворка streamlit.](https://github.com/ugapanyuk/ml_streamlit_example)
     - [Пример для фреймворка gradio.](https://github.com/ugapanyuk/ml_gradio_example)
     - [Пример для фреймворка dash.](https://github.com/ugapanyuk/ml_dash_example)
+- [Средства и способы визуализации данных.](https://github.com/ugapanyuk/python_fn1/wiki/VISUAL)
+- [Символьные вычисления с SymPy](https://docs.sympy.org/latest/index.html)
+    - [Матрицы (и дроби)](https://docs.sympy.org/latest/modules/matrices/matrices.html)
 
 ## Средства Jupyter и их расширения
 - [Jupyter notebook.](https://jupyter.org)

@@ -60,6 +60,7 @@
 - [Введение в модульное тестирование.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/python_test.pdf)
 
 ## Библиотеки и фреймворки для языка Python 
+- [Средства и способы визуализации данных.](https://github.com/ugapanyuk/python_fn1/wiki/VISUAL)
 - [Библиотеки обработки данных.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/data_libs_lect.pdf)
 - [Библиотеки разработки научных веб-приложений.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/web_libs_lect.pdf)
     - [Пример для фреймворка streamlit.](https://github.com/ugapanyuk/ml_streamlit_example)

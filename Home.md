@@ -68,6 +68,9 @@
 - [Средства и способы визуализации данных.](https://github.com/ugapanyuk/python_fn1/wiki/VISUAL)
 - [Символьные вычисления с SymPy.](https://docs.sympy.org/latest/index.html)
     - [Матрицы (и дроби).](https://docs.sympy.org/latest/modules/matrices/matrices.html)
+- Статистические библиотеки
+    - [Генерация данных на основе различных распределений.](https://numpy.org/doc/1.16/reference/routines.random.html)
+        - [Пример генерации.](https://stackabuse.com/generating-synthetic-data-with-numpy-and-scikit-learn/)
 
 ## Средства Jupyter и их расширения
 - [Jupyter notebook.](https://jupyter.org)

@@ -85,6 +85,7 @@
 - [Разведочный анализ данных. Исследование и визуализация данных.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/eda/eda_visualization.ipynb)
 - [Пример реализации метода k-ближайших соседей.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/knn/knn.ipynb)
 - [Пример прогнозирования временных рядов.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/timeseries/timeseries.ipynb)
+- [Градиентный спуск и линейные модели.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/linear/linear.ipynb)
 
 # Итоговая аттестация
 - [Вопросы к тесту.](https://github.com/ugapanyuk/python_fn1/blob/main/exam/test.pdf)

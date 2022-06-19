@@ -61,6 +61,11 @@
 
 ## Библиотеки и фреймворки для языка Python 
 - [Библиотеки обработки данных.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/data_libs_lect.pdf)
+    - [Введение в библиотеку Numpy.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/pandas/numpy_tutorial.ipynb)
+    - [Введение в библиотеку SciPy.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/pandas/scipy_tutorial.ipynb)
+    - [Введение в библиотеку Pandas.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/pandas/pandas_tutorial.ipynb)
+    - [Введение в библиотеку PandaSQL.](https://github.com/ugapanyuk/python_fn1/blob/main/notebooks/pandas/pandasql_tutorial.ipynb)
+
 - [Библиотеки разработки научных веб-приложений.](https://github.com/ugapanyuk/python_fn1/blob/main/pres/web_libs_lect.pdf)
     - [Пример для фреймворка streamlit.](https://github.com/ugapanyuk/ml_streamlit_example)
     - [Пример для фреймворка gradio.](https://github.com/ugapanyuk/ml_gradio_example)
